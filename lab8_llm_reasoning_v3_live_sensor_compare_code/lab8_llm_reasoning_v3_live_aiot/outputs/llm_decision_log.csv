@@ -1,0 +1,9 @@
+timestamp,context_id,scenario_id,provider,latency_ms,risk_level,control_allowed,need_human_review,validation
+2026-06-16T15:56:31.551971+00:00,c7602a4e-008e-4970-b7d2-24f3d6b13df8,lab_overcrowded_high_co2,mock,0.02,HIGH,False,True,OK
+2026-06-16T15:56:31.555946+00:00,ff67e5fe-9226-4708-b3de-d5ec1c656dab,fire_alarm_conflict,mock,0.02,MEDIUM,False,True,OK
+2026-06-16T15:56:31.562411+00:00,ed4cc41c-0a87-4d85-949e-567a03784aaf,fire_alarm_conflict,mock,0.02,MEDIUM,False,True,OK
+2026-06-18T00:42:23.683816+00:00,f8a05051-7bae-4a25-9e9d-a6e07353d128,lab_overcrowded_high_co2,mock,0.03,HIGH,False,True,OK
+2026-06-18T00:42:23.691693+00:00,06c23d28-dc67-4da9-bef6-c97fce163735,fire_alarm_conflict,mock,0.04,MEDIUM,False,True,OK
+2026-06-18T00:42:23.704187+00:00,6c7e57d2-5c4d-4420-b87c-801ca5694dc5,fire_alarm_conflict,mock,0.03,MEDIUM,False,True,OK
+2026-06-18T00:42:58.863162+00:00,f419fcda-01db-4add-a317-11d586c08482,lab_overcrowded_high_co2,mock,0.04,HIGH,False,True,OK
+2026-06-18T01:14:29.429171+00:00,7751ea56-37ec-4dde-91a4-e2721b94dec6,lab_overcrowded_high_co2,mock,0.06,HIGH,False,True,OK
